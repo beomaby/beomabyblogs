@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BEOMABY ☁ meu cantinho na internet</title>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stylesheet/home.css">
+</head>
+<body>
+<header>
+  <img src="stylesheet/imagens/Logotipo BEOMABY-cloud.png" alt="BEOMABY" class="logo">
+  <p class="slogan">anotações do meu cantinho nas nuvens ☁</p>
+  <nav>
+    <a href="home.html">início ღ</a><a href="apresentacao.html">portfólio</a><a href="produtos.html">projetos ⁂</a><a href="habilidades.html">habilidades</a><a href="resenha.html">resenhas ∞</a><a href="#mural">mural ✉</a>
+  </nav>
+  <div class="letreiro"><span>★ bem-vinde ao BEOMABY ★ deixe um recado no mural ★ programação, jogos e livros ★</span></div>
+</header>
+
+<main class="layout">
+<aside class="esq">
+  <section class="janela"><h3>sobre mim</h3>
+    <div class="foto redonda" data-label="sua foto"><img src="stylesheet/imagens/kaworu.jpg" alt="Kaworu Nagisa"></div>
+    <p>Um pouco sobre mim...</p>
+  </section>
+  <section class="janela"><h3>status</h3>
+    <p>● online</p>
+    <p><b>humor:</b> escreva aqui</p>
+    <p><b>jogando:</b> ...</p>
+    <p><b>lendo:</b> ...</p>
+    <p><b>ouvindo:</b> ...</p>
+  </section>
+  <section class="janela"><h3>interesses</h3>
+    <p class="tags"><span>💻 programação</span><span>🎮 jogos</span><span>📚 livros</span></p>
+  </section>
+  <section class="janela"><h3>biscoito da sorte</h3>
+    <button id="biscoito">🥠 quebrar</button>
+    <p id="sorte" aria-live="polite"></p>
+  </section>
+</aside>
+
+<div class="feed">
+  <input type="search" id="busca" placeholder="⌕ o que você procura?" aria-label="Buscar posts">
+
+  <article class="janela post"><h3>21 nov 2026</h3>
+    <h2>Minha jornada na programação</h2>
+    <div class="foto" data-label="capa do post"><img src="stylesheet/imagens/coding.avif" alt="Codificando"></div>
+    <p>Compartilhando minhas experiências...</p><a href="#">ler mais »</a>
+  </article>
+  <article class="janela post"><h3>18 nov 2026</h3>
+    <h2>Coisas que estou explorando</h2>
+    <div class="foto" data-label="capa do post"><img src="stylesheet/imagens/hqs.avif" alt="Minhas inspirações"></div>
+    <p>Uma coleção de descobertas e ideias.</p><a href="#">ler mais »</a>
+  </article>
+  <article class="janela post"><h3>22 nov 2026</h3>
+    <h2>Explorando o mundo dos jogos</h2>
+    <div class="foto" data-label="capa do post"><img src="stylesheet/imagens/game.avif" alt="Jogos recentes"></div>
+    <p>Minhas experiências com jogos recentes.</p><a href="#">ler mais »</a>
+  </article>
+
+  <section class="janela"><h3>álbum de polaroids</h3>
+    <div class="polaroids">
+      <figure><div class="foto" data-label="foto 1"></div><figcaption>um dia bom</figcaption></figure>
+      <figure><div class="foto" data-label="foto 2"></div><figcaption>meu setup</figcaption></figure>
+      <figure><div class="foto" data-label="foto 3"></div><figcaption>achadinho</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="janela"><h3>minha estante</h3>
+    <div class="polaroids">
+      <figure><div class="foto capa" data-label="livro"></div><figcaption>título<br>★★★★★</figcaption></figure>
+      <figure><div class="foto capa" data-label="jogo"></div><figcaption>título<br>★★★★☆</figcaption></figure>
+      <figure><div class="foto capa" data-label="hq"></div><figcaption>título<br>★★★☆☆</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="janela" id="mural"><h3>mural de recados</h3>
+    <form id="form-recado">
+      <input id="nome" placeholder="seu nome" aria-label="Seu nome" required maxlength="30">
+      <input id="recado" placeholder="seu recado ♡" aria-label="Seu recado" required maxlength="140">
+      <button>enviar</button>
+    </form>
+    <ul id="recados"></ul>
+  </section>
+</div>
+
+<aside class="dir">
+  <img src="stylesheet/imagens/dogvoador.gif" alt="Cachorro voando em um tapete mágico" class="gif">
+  <section class="janela"><h3>favoritos</h3>
+    <p><b>jogo:</b> ...</p><p><b>livro:</b> ...</p><p><b>cor:</b> azul 💙</p>
+  </section>
+  <section class="janela"><h3>enquete</h3>
+    <p>O que eu posto depois?</p>
+    <div class="enquete"><button>programação</button><button>jogos</button><button>livros</button></div>
+    <p id="voto" aria-live="polite"></p>
+  </section>
+  <section class="janela"><h3>quero fazer</h3>
+    <label><input type="checkbox"> zerar um jogo</label>
+    <label><input type="checkbox"> terminar um livro</label>
+    <label><input type="checkbox"> publicar um projeto</label>
+  </section>
+  <section class="janela"><h3>blogs amigos</h3>
+    <div class="foto botao" data-label="88x31"></div>
+    <div class="foto botao" data-label="88x31"></div>
+  </section>
+</aside>
+</main>
+
+<footer>feito com ♡ em HTML e CSS · BEOMABY 2026</footer>
+<div class="cursor" aria-hidden="true">★</div>
+<script src="home.js"></script>
+</body>
+</html>

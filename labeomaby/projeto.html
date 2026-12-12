@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetos e Aprendizados - Gabrielle</title>
+    <link rel="stylesheet" href="stylesheet/apresentacao.css">
+    <link rel="stylesheet" href="stylesheet/projeto.css">
+</head>
+<body>
+
+    <header>
+        <div class="cabecalho">
+            <h1>Gabrielle</h1>
+            <p>Projetos e aprendizados</p>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a class="link" href="apresentacao.html">Portfólio</a></li>
+                <li><a class="link" href="#eletronica">Eletrônica</a></li>
+                <li><a class="link" href="#web">Web</a></li>
+                <li><a class="link" href="#java">Java</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- INTRODUÇÃO COM TERMINAL -->
+        <section class="secao intro">
+            <div class="intro-texto">
+                <h2>O que tenho aprendido</h2>
+                <p>
+                    Aqui reúno o que estudo no curso de Informática: como os circuitos
+                    funcionam, como construir páginas web e como pensar em lógica
+                    de programação com Java.
+                </p>
+            </div>
+
+            <div class="terminal" aria-label="Resumo das áreas estudadas">
+                <div class="terminal-barra">
+                    <span></span><span></span><span></span>
+                    <small>gabrielle@informatica:~</small>
+                </div>
+                <div class="terminal-corpo">
+                    <p><span class="prompt">$</span> ls aprendizados/</p>
+                    <p class="saida">
+                        <a href="#eletronica">eletronica/</a>
+                        <a href="#web">web/</a>
+                        <a href="#java">java/</a>
+                    </p>
+                    <p><span class="prompt">$</span> <span class="cursor"></span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ELETRÔNICA -->
+        <section id="eletronica" class="secao">
+            <h2 class="titulo-area"><span>//</span> Eletrônica</h2>
+            <p class="subtitulo">
+                Os primeiros passos para entender como a energia percorre um circuito.
+            </p>
+
+            <div class="grade">
+                <article class="item">
+                    <h3>Lei de Ohm</h3>
+                    <p>
+                        Relação entre tensão (V), corrente (I) e resistência (R).
+                        Serve de base para calcular qualquer circuito simples.
+                    </p>
+                    <div class="tags"><span>tensão</span><span>corrente</span><span>resistência</span></div>
+                </article>
+
+                <article class="item">
+                    <h3>Protoboard e componentes</h3>
+                    <p>
+                        Montagem de circuitos sem solda usando LEDs, resistores,
+                        botões e fios, e leitura de como as trilhas se conectam.
+                    </p>
+                    <div class="tags"><span>LED</span><span>resistor</span><span>botão</span></div>
+                </article>
+
+                <article class="item">
+                    <h3>Circuito em série e paralelo</h3>
+                    <p>
+                        Diferença entre ligar componentes um após o outro ou lado a lado,
+                        e como isso muda a corrente e o brilho de cada LED.
+                    </p>
+                    <div class="tags"><span>série</span><span>paralelo</span></div>
+                </article>
+            </div>
+
+            <div class="codigo">
+                <div class="codigo-titulo">Exemplo: resistor para um LED</div>
+<pre><code><span class="c">// Fonte de 5 V, LED de 2 V com corrente de 20 mA</span>
+R = (V_fonte - V_led) / I
+R = (5 - 2) / 0,02
+R = <span class="n">150</span> Ω</code></pre>
+            </div>
+        </section>
+
+        <!-- WEB -->
+        <section id="web" class="secao">
+            <h2 class="titulo-area"><span>//</span> Desenvolvimento Web</h2>
+            <p class="subtitulo">
+                Como estruturar, estilizar e adaptar uma página para qualquer tela.
+            </p>
+
+            <div class="grade">
+                <article class="item">
+                    <h3>HTML semântico</h3>
+                    <p>
+                        Uso de <code>header</code>, <code>nav</code>, <code>main</code>,
+                        <code>section</code> e <code>footer</code> para organizar o conteúdo
+                        com sentido.
+                    </p>
+                    <div class="tags"><span>HTML</span><span>estrutura</span></div>
+                </article>
+
+                <article class="item">
+                    <h3>CSS e Flexbox</h3>
+                    <p>
+                        Cores, espaçamentos, cards e alinhamento de elementos
+                        usando <code>display: flex</code>.
+                    </p>
+                    <div class="tags"><span>CSS</span><span>flexbox</span></div>
+                </article>
+
+                <article class="item">
+                    <h3>Responsividade</h3>
+                    <p>
+                        Layouts que se ajustam ao celular, ao tablet e ao computador
+                        com <code>@media</code> e <code>flex-wrap</code>.
+                    </p>
+                    <div class="tags"><span>media queries</span><span>mobile</span></div>
+                </article>
+            </div>
+
+            <div class="codigo">
+                <div class="codigo-titulo">Exemplo: cards que quebram de linha</div>
+<pre><code><span class="s">.projetos</span> {
+    <span class="p">display</span>: flex;
+    <span class="p">flex-wrap</span>: wrap;
+    <span class="p">gap</span>: <span class="n">30px</span>;
+}
+
+<span class="k">@media</span> (max-width: <span class="n">600px</span>) {
+    <span class="s">.card</span> { <span class="p">flex</span>: <span class="n">1 1 100%</span>; }
+}</code></pre>
+            </div>
+        </section>
+
+        <!-- JAVA -->
+        <section id="java" class="secao">
+            <h2 class="titulo-area"><span>//</span> Lógica de programação em Java</h2>
+            <p class="subtitulo">
+                Pensar o problema em etapas antes de escrever o código.
+            </p>
+
+            <div class="grade">
+                <article class="item">
+                    <h3>Variáveis e tipos</h3>
+                    <p>
+                        Guardar dados com <code>int</code>, <code>double</code>,
+                        <code>String</code> e <code>boolean</code>.
+                    </p>
+                    <div class="tags"><span>int</span><span>String</span><span>boolean</span></div>
+                </article>
+
+                <article class="item">
+                    <h3>Condicionais</h3>
+                    <p>
+                        Tomar decisões no programa com <code>if</code>, <code>else</code>
+                        e <code>switch</code>.
+                    </p>
+                    <div class="tags"><span>if / else</span><span>switch</span></div>
+                </article>
+
+                <article class="item">
+                    <h3>Laços de repetição</h3>
+                    <p>
+                        Repetir tarefas com <code>for</code> e <code>while</code>,
+                        evitando escrever o mesmo código várias vezes.
+                    </p>
+                    <div class="tags"><span>for</span><span>while</span></div>
+                </article>
+
+                <article class="item">
+                    <h3>Vetores e métodos</h3>
+                    <p>
+                        Guardar vários valores em um só lugar e dividir o programa em
+                        partes menores e reutilizáveis.
+                    </p>
+                    <div class="tags"><span>array</span><span>métodos</span></div>
+                </article>
+            </div>
+
+            <div class="codigo">
+                <div class="codigo-titulo">Exemplo: tabuada com laço for</div>
+<pre><code><span class="k">public class</span> Tabuada {
+    <span class="k">public static void</span> main(String[] args) {
+        <span class="k">int</span> numero = <span class="n">7</span>;
+
+        <span class="k">for</span> (<span class="k">int</span> i = <span class="n">1</span>; i &lt;= <span class="n">10</span>; i++) {
+            System.out.println(numero + <span class="s">" x "</span> + i + <span class="s">" = "</span> + (numero * i));
+        }
+    }
+}</code></pre>
+            </div>
+        </section>
+
+        <!-- PRÓXIMOS PASSOS -->
+        <section class="secao contato">
+            <h2>Próximos passos</h2>
+            <p>Continuo estudando e juntando tudo isso em projetos cada vez maiores.</p>
+            <br>
+            <a href="apresentacao.html" class="botao">Voltar ao portfólio</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 - Portfólio de Gabrielle</p>
+    </footer>
+</body>
+</html>

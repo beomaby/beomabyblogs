@@ -1,0 +1,284 @@
+/* ==========================
+   1. CONFIGURAÇÕES GERAIS
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --blue-dark: #1389a5;
+    --blue: #47a2bd;
+    --blue-light: #e8eff9;
+    --blue-pale: #f5f8fd;
+    --text: #303744;
+    --text-soft: #697386;
+    --white: #ffffff;
+    --border: #dce5f2;
+}
+
+body {
+    background-color: var(--blue-pale);
+    color: var(--text);
+
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.8;
+
+    padding: 60px 20px;
+}
+
+
+/* ==========================
+   2. CONTAINER PRINCIPAL
+========================== */
+
+.review {
+    max-width: 900px;
+    margin: 0 auto;
+
+    background-color: var(--white);
+
+    border: 1px solid var(--border);
+    border-radius: 18px;
+
+    padding: 55px 65px;
+
+    box-shadow: 0 12px 40px rgba(36, 59, 100, 0.06);
+}
+
+
+/* ==========================
+   3. CABEÇALHO
+========================== */
+
+.back-button {
+    color: var(--blue-dark);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+    transition: color 0.2s;
+}
+
+.back-button:hover {
+    color: var(--blue);
+    text-decoration: underline;
+}
+
+.review-header {
+    text-align: center;
+
+    padding-bottom: 35px;
+    margin-bottom: 35px;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.eyebrow {
+    display: inline-block;
+
+    color: var(--blue);
+
+    font-size: 0.75rem;
+    font-weight: bold;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 20px;
+}
+
+.review-header {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    padding-bottom: 35px;
+    margin-bottom: 35px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+    flex-direction: row;
+}
+
+.book-cover {
+    width: 150px;
+    height: auto;
+    flex-shrink: 0;
+    border-radius: 6px;
+    box-shadow: 0 8px 20px rgba(36, 59, 100, 0.15);
+}
+
+.book-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.book-details .eyebrow {
+    display: block;
+    margin-bottom: 20px;
+}
+
+.book-details h1 {
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.book-info {
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+}
+.book-details {
+    flex: 1;
+}
+
+.book-info {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.book-emoji {
+    font-family: Arial, sans-serif;
+    font-size: 0.8em;
+}
+
+.author {
+    color: var(--text-soft);
+    font-size: 0.95rem;
+}
+
+/* ==========================
+   4. INFORMAÇÕES DO LIVRO
+========================== */
+
+.book-info {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: 25px;
+}
+
+.book-info span {
+    background-color: var(--blue-light);
+    color: var(--blue-dark);
+
+    padding: 7px 13px;
+
+    border-radius: 20px;
+
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+
+/* ==========================
+   5. TEXTO DA RESENHA
+========================== */
+
+.review-content {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.review-content p {
+    font-size: 1rem;
+    line-height: 1.95;
+
+    color: var(--text);
+
+    margin-bottom: 24px;
+
+    text-align: left;
+}
+
+.review-content p:first-child::first-letter {
+    color: var(--blue);
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 2.8rem;
+    font-weight: bold;
+
+    float: left;
+
+    line-height: 1;
+    padding-right: 8px;
+}
+
+
+/* ==========================
+   6. RODAPÉ
+========================== */
+
+.review-footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: 40px;
+    padding-top: 20px;
+
+    border-top: 1px solid var(--border);
+
+    color: var(--text-soft);
+
+    font-size: 0.7rem;
+    letter-spacing: 1.5px;
+}
+
+
+/* 7. RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 20px 12px;
+    }
+
+    .review {
+        padding: 30px 22px;
+        border-radius: 12px;
+    }
+
+    .review-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .book-cover {
+        width: 150px;
+    }
+
+    .book-details .eyebrow {
+        margin-bottom: 15px;
+    }
+
+    .book-details h1 {
+        font-size: 2rem;
+    }
+
+    .review-content p {
+        font-size: 0.95rem;
+        line-height: 1.85;
+    }
+
+    .book-info {
+        gap: 8px;
+        justify-content: center;
+    }
+
+    .review-footer {
+        font-size: 0.6rem;
+    }
+}
